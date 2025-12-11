@@ -1,2 +1,82 @@
-# Smart-Personal-Budget-Manager
-A simple, console-based application written in C to manage book records in a library. This program is designed using basic C structures and functions, making it an excellent demonstration of fundamental programming concepts, array handling, and modular design for first-semester students.
+# Smart personal budget manager
+
+A minimal console budget tracker written in C. It stores expenses in a local `expenses.txt` CSV file and lets you add entries, view all records, and see a month summary.
+
+## Features
+- Add an expense with date, category, amount, and a short description.
+- View all expenses in a simple table with IDs.
+- Monthly summary with totals and a highest-spend category.
+
+## Requirements
+- GCC or any C compiler.
+
+## Build
+```sh
+gcc finance_tracker.c -o finance_tracker
+```
+
+## Run
+- Linux/macOS:
+```sh
+./finance_tracker
+```
+- Windows:
+```powershell
+.\finance_tracker.exe
+```
+
+An `expenses.txt` file is created in the same folder after your first saved expense. Back it up if you need to preserve history.
+# Finance Tracker
+
+A simple command-line finance tracker written in C that allows you to track income and expenses.
+
+## Features
+
+- Add income transactions
+- Add expense transactions
+- View current balance (income - expenses)
+- View all transactions
+- Simple numeric menu navigation
+
+## Compilation
+
+To compile the program, use:
+
+```bash
+gcc finance_tracker.c -o finance_tracker
+```
+
+Or on Windows with MinGW:
+
+```bash
+gcc finance_tracker.c -o finance_tracker.exe
+```
+
+## Usage
+
+Run the compiled program:
+
+```bash
+./finance_tracker
+```
+
+or on Windows:
+
+```bash
+finance_tracker.exe
+```
+
+Then use the numeric menu to navigate:
+- `1` - Add Income
+- `2` - Add Expense
+- `3` - View Balance
+- `4` - View All Transactions
+- `5` - Exit
+
+## Notes
+
+- Transactions are stored in memory and will be lost when the program exits
+- Maximum of 100 transactions per session
+- All amounts must be positive numbers
+
+
